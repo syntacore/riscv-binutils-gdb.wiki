@@ -42,3 +42,5 @@ Run program:
 > c
 
 Press **CTRL-C** To break execution
+
+GDB command `monitor ...` pass arguments directly to _openocd_
