@@ -1,4 +1,7 @@
 # GDB Build and install
+## Prerequisites
+`libexpat`, `python2.7-dev`
+## Configure
 Setup environment variable:
 
 `export RISCV=/home/tools32i/riscv32i`
